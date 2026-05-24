@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense para saber los atributos posibles.
+    // Mantenga el puntero para ver las descripciones de los existentes atributos.
+    // Para más información, visite: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "actividad_2",
+            "cwd": "actividad_2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "actividad_2 (profile mode)",
+            "cwd": "actividad_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "actividad_2 (release mode)",
+            "cwd": "actividad_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
